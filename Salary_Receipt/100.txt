@@ -1,0 +1,19 @@
+	Company Name, XYZ
+	Address: Xyz, Floor4
+-----------------------------------------------
+ Employee ID		:  100
+ Salary Of		:  August-2025
+ Generated On		:  09-08-25
+-----------------------------------------------
+ total Days		:  31
+ Total Present		:  29
+ Total Absent		:  2
+ Convence		:  Rs.4000
+ Medical		:  Rs.2000
+ PF		:  Rs.1100
+ Gross Payment		:  Rs.42000
+ Net Salary		:  Rs.40190.32
+-----------------------------------------------
+ This is computer generated slip, not
+ required any signature
+
